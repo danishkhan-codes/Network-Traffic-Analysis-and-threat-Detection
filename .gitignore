@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+
+# Data files (keep sample instructions, ignore real captures)
+data/*.pcap
+data/*.pcapng
+data/*.cap
+
+# Generated reports
+reports/*.md
+reports/*.txt
+reports/*.pdf
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
