@@ -317,9 +317,3 @@ Look for: multiple destination ports, SYN packets without SYN|ACK responses
 ## 📄 Licence
 
 This project is for educational purposes only. Use only on networks and systems you own or have explicit written permission to test.
-
----
-
-## 👤 Author
-
-[Your Name / GitHub Profile]
